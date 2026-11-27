@@ -2,7 +2,7 @@
 
 ![HSRest Summary](images/Summary_image_abs.jpg)
 
-## 1. Overview
+# 1. Overview
 
 HSRest is a hyperspectral image restoration benchmark constructed from real-world
 EO-1 Hyperion imagery. The benchmark provides data and reproducible degradation
@@ -20,15 +20,13 @@ The generated benchmark data are distributed separately from the GitHub
 repository.
 
 **Generated data:**  
-Only generated validation data has been given for reference. The full data will be uploaded upon acceptance.
+Only validation data has been provided; the entire dataset will be uploaded in camera-ready version.
 
 ---
 
 # 2. Repository Structure
 
-```text
-HSRest_Dataset/
-│
+HSRest/
 ├── data/
 │   └── val_data.txt
 │
@@ -46,14 +44,20 @@ HSRest_Dataset/
 │       └── patch_super_x8.py
 │
 ├── eval/
-│   ├── dn_10.parquet
-│   ├── dn_30.parquet
-│   ├── dn_50.parquet
-│   ├── dn_70.parquet
-│   ├── dn_90.parquet
-│   ├── patch_metadata_x2.parquet
-│   ├── patch_metadata_x4.parquet
-│   └── patch_metadata_x8.parquet
+│   ├── denoise/
+│   │   ├── dn_10.parquet
+│   │   ├── dn_30.parquet
+│   │   ├── dn_50.parquet
+│   │   ├── dn_70.parquet
+│   │   └── dn_90.parquet
+│   │
+│   ├── inpainting/
+│   │   └── inpaint_metadata.parquet
+│   │
+│   └── super_resolution/
+│       ├── patch_metadata_x2.parquet
+│       ├── patch_metadata_x4.parquet
+│       └── patch_metadata_x8.parquet
 │
 ├── images/
 │   └── Summary_image_abs.jpg
@@ -62,8 +66,5 @@ HSRest_Dataset/
 │   ├── hsrest_metadata.csv
 │   └── hsrest_metadata.json
 │
-├── splits/
-│
 ├── dataset_card.md
-│
 └── LICENSE

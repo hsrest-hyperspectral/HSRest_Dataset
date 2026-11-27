@@ -19,11 +19,12 @@ from skimage.transform import resize
 # CONFIG
 # =========================================================
 
-INPUT_PARQUET = "/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/patch_n_split/patch_metadata.parquet"
 
-MNF_PARQUET = "/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/patch_split_mnf/patch_metadata_mnf_all.parquet"
+INPUT_PARQUET = "Input parquet metadata file"
 
-OUTPUT_BASE = Path("/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/patch_super/x4")
+MNF_PARQUET = "MNF parquet metadata file"
+
+OUTPUT_BASE = Path("Location for the output files of x4 super resolution")
 
 OUTPUT_PARQUET = OUTPUT_BASE / "patch_metadata_x4.parquet"
 FAILED_CSV = OUTPUT_BASE / "patch_metadata_x4.failed.csv"

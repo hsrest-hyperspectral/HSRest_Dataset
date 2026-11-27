@@ -17,11 +17,11 @@ from PIL import Image
 # ============================================================
 
 INPUT_ROOT = Path(
-    "/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/patch_n_split"
+    "Input split patch path"
 )
 
 OUTPUT_ROOT = Path(
-    "/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/inpaint_data"
+    "Output path for the inpaint data"
 )
 
 SEED = 2026

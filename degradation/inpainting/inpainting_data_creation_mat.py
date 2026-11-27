@@ -21,11 +21,11 @@ import matplotlib.pyplot as plt
 # ============================================================
 
 INPUT_ROOT = Path(
-    "/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/inpaint_data/selected_tiffs"
+    "Input path to the selected tiff files"
 )
 
 OUTPUT_ROOT = Path(
-    "/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/inpaint_data/total"
+    "Output folder location for all the files"
 )
 
 REAL_ROOT = OUTPUT_ROOT / "real"

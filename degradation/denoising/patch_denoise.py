@@ -16,11 +16,11 @@ import time
 # CONFIG
 # =========================================================
 
-INPUT_PARQUET = "/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/patch_n_split/patch_metadata.parquet"
+INPUT_PARQUET = "Enter input metadata parquet path"
 
-OUTPUT_BASE = Path("/home/cvpr_pg_2/sudikin/data5_cvpr_pg_2/dataset/patch_noisy")
+OUTPUT_BASE = Path("Output folder")
 
-BASE_REL = Path("/Data5/data5_cvpr_pg_2/dataset/patch_n_split")
+BASE_REL = Path("Base path")
 
 NOISE_LEVELS = [10, 30, 50, 70, 90]
 
