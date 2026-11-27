@@ -4,28 +4,26 @@
 
 # 1. Overview
 
-HSRest is a hyperspectral image restoration benchmark constructed from real-world
-EO-1 Hyperion imagery. The benchmark provides data and reproducible degradation
-protocols for three restoration tasks:
+HSRest is a hyperspectral image restoration benchmark constructed from real-world EO-1 Hyperion imagery. The benchmark provides data and reproducible degradation protocols for three restoration tasks:
 
 1. Gaussian denoising
 2. Spatial super-resolution
 3. Structured inpainting
 
-The repository contains the scripts used to generate the task-specific data,
-scene-level metadata, patch-level metadata, benchmark split information, and
-evaluation records.
+The repository contains the scripts used to generate task-specific data, scene-level metadata, patch-level metadata, benchmark split information, and evaluation records.
 
-The generated benchmark data are distributed separately from the GitHub
-repository.
+The generated benchmark data are distributed separately from the GitHub repository.
 
 **Generated data:**  
-Only validation data has been provided; the entire dataset will be uploaded in camera-ready version.
+Only validation data have been provided; the entire dataset will be uploaded in the camera-ready version.
 
 ---
 
 # 2. Repository Structure
 
+The repository is organized as follows:
+
+```text
 HSRest/
 ├── data/
 │   └── val_data.txt
